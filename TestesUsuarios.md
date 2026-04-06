@@ -20,7 +20,7 @@ Os testes foram realizados de forma presencial no Inteli, sem exigência de púb
 
 **Tela Inicial (`/`)**
 
-![Tela Inicial](./assets/prototipo/f1_w01_tela_início.png)
+![Tela Inicial](./Tela.png)
 
 A tela inicial é o ponto de entrada da aplicação. Ela exibe o logotipo da NoFeeling centralizado, um cabeçalho com o logo da Suzano e um seletor de perfil (Usuário / Executivo) no canto superior direito. Dependendo do perfil escolhido, são exibidos um ou dois botões de ação: "Ocorrências" e/ou "Criar ocorrência".
 
